@@ -12,7 +12,6 @@ $Admin = ( object ) [
     'greeting' => "خوش آمدید، ادمین!",
     'subtext' => "امروز چه کاری می‌خواهید انجام دهید؟"
 ];
-
 $Stats = new stdClass();
 $Stats->users = 1243;
 $Stats->orders = 42;
@@ -70,7 +69,7 @@ $footer->text = "پنل مدیریت — احسان مسعودی پور";
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>پنل مدیریت</title>
-    <link rel="stylesheet" href="Admin.css">
+    <link rel="stylesheet" href="Admin copy.css">
 </head>
 <body>
 
